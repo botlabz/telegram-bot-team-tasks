@@ -1,6 +1,6 @@
-# Team Tasks 🤖
+# Telegram Bot: Team Tasks — Free & Open Source 🤖
 
-Create and assign tasks to team members, track status and notify on assignment or completion.
+**Team Tasks** is a free, open-source Telegram bot that creates and assigns tasks to team members, tracks status and notifies on assignment or completion. Self-host it for free on Cloudflare Workers — full source code included (MIT).
 
 > 🪪 **License:** MIT — free for personal and commercial use.
 
@@ -140,6 +140,21 @@ telegram-bot-team-tasks/
 ## 🆓 Free & open source
 
 This project is released under the **MIT License** — free for personal and commercial use.
+
+---
+
+## 🤖 More free Telegram bots
+
+Part of a free, open-source Telegram bot collection by [botlabz](https://github.com/botlabz):
+
+- [AI Code Fixer](https://github.com/botlabz/telegram-bot-ai-code-fixer)
+- [AI Content Generator](https://github.com/botlabz/telegram-bot-ai-content-generator)
+- [AI Document Chat](https://github.com/botlabz/telegram-bot-ai-document-chat)
+- [AI File Analyzer](https://github.com/botlabz/telegram-bot-ai-file-analyzer)
+- [AI GitHub Tracker](https://github.com/botlabz/telegram-bot-ai-github-tracker)
+- [AI News Digest](https://github.com/botlabz/telegram-bot-ai-news-digest)
+
+Browse all bots in the [tele-bot](https://github.com/botlabz/tele-bot) org.
 
 ---
 
